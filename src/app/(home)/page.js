@@ -3,8 +3,8 @@ import React from 'react'
 
 const Home = () => {
   return (
-    <div className='text-amber-500'>Home
-    <Button>Hello worl</Button>
+    <div className='text-red-500 p-4 '>Home
+      <Button>Hello world</Button>
     </div>
   )
 }
