@@ -68,10 +68,10 @@ const Navbar = () => {
             <div className="flex lg:hidden items-center justify-center">
                 <Button
                     variant="ghost"
-                    className="size-14 border-transparent bg-white"
+                    className="size-12 border-transparent bg-white"
                     onClick={() => setIsSidebarOpen(true)}
                 >
-                    <MenuIcon />
+                    <MenuIcon size={14} />
                 </Button>
             </div>
         </nav >
